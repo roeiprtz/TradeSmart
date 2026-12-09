@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1080527844398",
+    "project_id": "tradesmart-8750b",
+    "storage_bucket": "tradesmart-8750b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1080527844398:android:80a1a969f2496196df9bbf",
+        "android_client_info": {
+          "package_name": "com.example.tradesmart"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBadbJTZtjvbYL1Vmb18ZwqgBs89XqElRI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
